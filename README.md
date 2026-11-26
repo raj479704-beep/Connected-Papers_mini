@@ -1,7 +1,8 @@
-# Mini Connected Papers
+# Spidey Connected Papers
 
-A personal Connected Papers–style tool. Give it a paper (or search keywords)
-and it produces an interactive graph of related papers, where relatedness
+A personal Connected Papers–style tool, dressed as your friendly
+neighborhood citation network (Spider-Man-themed web UI). Give it a paper
+(or search keywords) and it produces an interactive graph of related papers, where relatedness
 comes from **co-citation** and **bibliographic coupling** — so papers link up
 even when they never cite each other directly.
 
